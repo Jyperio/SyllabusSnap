@@ -3,7 +3,6 @@
 
 **One-liner:** Paste (or drop text from) a syllabus, auto-extract due dates, build a weekly study plan, export a ready-to-import **.ics** calendar, and toggle a Pomodoro-style **Focus Mode** that blocks distracting sites.
 
-**Why this wins:**
 
 * **Relevance (Productivity & Education):** Turns course materials into actionable plans students actually follow.
 * **Technical Rigor (but finishable fast):** Lightweight parsing + Chrome alarms/notifications + ICS generation + site blocking overlay. Optional AI summarization if time allows.
@@ -66,3 +65,4 @@ SyllabusSnap/
 ```
 
 ---
+
