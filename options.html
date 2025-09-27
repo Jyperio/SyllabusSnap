@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SyllabusSnap Options</title>
+  <style>
+    body{font-family:system-ui;margin:16px;max-width:720px}
+    table{width:100%;border-collapse:collapse} th,td{border-bottom:1px solid #ddd;padding:6px}
+    .row{display:flex;gap:12px;align-items:center;margin:8px 0}
+    label{width:260px}
+  </style>
+</head>
+<body>
+  <h1>Options</h1>
+
+  <h2>Privacy</h2>
+  <p><strong>On-device only:</strong> SyllabusSnap never uploads your data. Everything stays in your browser.</p>
+
+  <h2>Semester</h2>
+  <div class="row"><label>Semester start (Mon recommended)</label> <input id="semStart" type="date" /></div>
+  <div class="row"><label>Total weeks</label> <input id="semWeeks" type="number" min="8" max="20" step="1" /></div>
+  <div class="row"><label>Week ends on</label>
+    <select id="weekEnd"><option value="sun">Sunday</option><option value="sat">Saturday</option></select>
+  </div>
+
+  <h2>Library & OER</h2>
+  <div class="row"><label>Campus library search URL (optional)</label>
+    <input id="libUrl" type="url" placeholder="https://yourlibrary.edu/discovery/search?query=any,contains,${q}" />
+  </div>
+  <div class="row" style="align-items:flex-start">
+  <label>Custom resource links (one per line; use ${q})</label>
+  <textarea id="customLinks" rows="4" style="flex:1"
+    placeholder="https://scholar.google.com/scholar?q=${q}
+https://worldcat.org/search?q=${q}"></textarea>
+</div>
+
+  <h2>Focus Settings</h2>
+  <div class="row"><label><input type="checkbox" id="autoFocusEnabled"/> Enable deadline-aware auto Focus</label></div>
+  <div class="row"><label>Auto-focus threshold (hours)</label> <input id="autoFocusHours" type="number" min="1" max="24" step="1" /></div>
+
+  <h2>Study Block Defaults</h2>
+  <div class="row"><label>Blocks per task</label> <input id="splitBlocks" type="number" min="1" max="6" step="1" /></div>
+  <div class="row"><label>Minutes per block</label> <input id="splitMinutes" type="number" min="15" max="120" step="5" /></div>
+  <div class="row"><label>Time of day for blocks (HH:MM)</label> <input id="splitTimeOfDay" type="time" /></div>
+
+  <h2>Blocklist</h2>
+  <p>Sites to block during Focus Mode</p>
+  <table>
+    <thead><tr><th>Hostname</th><th></th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <button id="add">Add</button>
+  <button id="save">Save</button>
+
+  <script src="options.js" type="module"></script>
+</body>
+</html>

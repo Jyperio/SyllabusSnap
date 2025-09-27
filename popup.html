@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SyllabusSnap</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>SyllabusSnap</h1>
+    <div style="display:flex; gap:8px; align-items:center;">
+      <span class="badge" title="Local only; no uploads">On-device</span>
+      <button id="btnFocus">Start 25m Focus</button>
+    </div>
+  </header>
+
+  <section>
+    <label for="syllabus">Paste syllabus text:</label>
+    <textarea id="syllabus" placeholder="Paste anything: 'Week 5 Midterm', 'Final (Week 15)', or dated lines like 'Oct 14 — Quiz'" rows="8"></textarea>
+    <div class="actions">
+      <button id="btnParse">Parse Tasks</button>
+      <button id="btnFlexParse">Flex Parse (Week-based)</button>
+      <button id="btnAdd">Add Task</button>
+      <button id="btnSplit">Generate Study Blocks</button>
+      <button id="btnSave">Save</button>
+      <button id="btnExport">Export .ics</button>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tasks</h2>
+    <table id="tasks">
+      <thead>
+        <tr><th>Course</th><th>Title</th><th>When (Local)</th><th>Len</th><th></th></tr>
+      </thead>
+      <tbody id="taskRows"></tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Study & Resources</h2>
+    <div id="advice"></div>
+    <div id="resources"></div>
+  </section>
+
+  <footer>
+    <a href="options.html" target="_blank">Options</a>
+  </footer>
+
+  <!-- Exactly one module script: popup.js imports others -->
+  <script src="popup.js" type="module"></script>
+</body>
+</html>
