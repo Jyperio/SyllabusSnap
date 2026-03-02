@@ -13,22 +13,15 @@
 
 ## Scope Levels
 
-**MVP (6–8 hrs)**
-
+**MVP**
 * Paste syllabus text → parse tasks with regex heuristics
 * Edit tasks inline (title/date/course)
 * Save to `chrome.storage.local`
 * Export **.ics** file
 * Start **25-min Focus Mode** → block common distractions, show countdown badge + notification
-
-**Polish (8–12 hrs)**
-
 * Options page: custom blocklist & default course names
 * Multiple courses; color tags in UI
 * Alarm reminders: “Due tonight 11:59p: …”
-
-**Stretch (12–16 hrs)**
-
 * PDF text extraction (simple: ask user to copy/paste)
 * Optional Gemini summarization for long syllabi → pre-suggest tasks
 * “Smart split” (auto makes study sub-tasks before due date)
@@ -65,4 +58,5 @@ SyllabusSnap/
 ```
 
 ---
+
 
